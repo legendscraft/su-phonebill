@@ -1,0 +1,24 @@
+.pin-list {
+    padding: 8px 5px;
+}
+.menu-pad{
+	padding-top: 10px;
+}
+
+
+.blue-bg {
+    background: #354E9D;
+}
+
+.text-white{
+	color: #ffffff;
+}
+
+.alert > ul {
+  list-style-type: none;
+}
+
+
+.disabled_account_bg{
+	background-color: #323232;
+}
